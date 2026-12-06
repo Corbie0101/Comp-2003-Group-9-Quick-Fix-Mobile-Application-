@@ -1,0 +1,22 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#F5F9FC">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="28dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="QUICK PHONE FIX" android:textColor="#076B9D" android:textSize="23sp" android:textStyle="bold"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Staff dashboard" android:textColor="#20265B" android:textSize="30sp"
+            android:textStyle="bold" android:layout_marginTop="32dp"/>
+        <TextView android:id="@+id/welcomeText" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="16sp" android:layout_marginTop="12dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/field" android:padding="20dp" android:layout_marginTop="24dp"
+            android:textSize="16sp" android:text="Planned features\n\n• Manage repair requests\n\n• Manage appointments\n\n• Update repair statuses\n\n• View customer enquiries"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Dashboard preview only. Features are not connected yet." android:layout_marginTop="16dp"/>
+        <Button android:id="@+id/logoutButton" android:layout_width="match_parent" android:layout_height="56dp"
+            android:background="@drawable/button" android:textColor="#FFFFFF" android:text="Log out"
+            android:textAllCaps="false" android:layout_marginTop="28dp"/>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,43 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:background="#F5F9FC">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="28dp" android:gravity="center_vertical"
+        android:focusableInTouchMode="true">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="QUICK PHONE FIX" android:textSize="23sp" android:textStyle="bold"
+            android:textColor="#076B9D" android:gravity="center"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="STAFF PORTAL" android:gravity="center" android:textSize="12sp"
+            android:textColor="#C62828" android:layout_marginTop="8dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Staff login" android:textSize="32sp" android:textStyle="bold"
+            android:textColor="#20265B" android:layout_marginTop="40dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Sign in to manage repairs and appointments." android:textSize="16sp"
+            android:textColor="#53657C" android:layout_marginTop="8dp" android:layout_marginBottom="24dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Staff email" android:textStyle="bold" android:labelFor="@+id/email"/>
+        <EditText android:id="@id/email" android:layout_width="match_parent" android:layout_height="56dp"
+            android:background="@drawable/field" android:padding="14dp" android:layout_marginTop="8dp"
+            android:hint="Enter email" android:inputType="textEmailAddress" android:singleLine="true"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Password" android:textStyle="bold" android:layout_marginTop="20dp"
+            android:labelFor="@+id/password"/>
+        <EditText android:id="@id/password" android:layout_width="match_parent" android:layout_height="56dp"
+            android:background="@drawable/field" android:padding="14dp" android:layout_marginTop="8dp"
+            android:hint="Enter password" android:inputType="textPassword" android:singleLine="true"
+            android:saveEnabled="false"/>
+        <CheckBox android:id="@+id/showPassword" android:layout_width="wrap_content"
+            android:layout_height="48dp" android:text="Show password" android:saveEnabled="false"/>
+        <TextView android:id="@+id/errorMessage" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textColor="#C62828"
+            android:accessibilityLiveRegion="polite" android:visibility="gone" android:layout_marginBottom="12dp"/>
+        <Button android:id="@+id/loginButton" android:layout_width="match_parent" android:layout_height="56dp"
+            android:background="@drawable/button" android:text="Log in" android:textColor="#FFFFFF"
+            android:textAllCaps="false" android:textSize="17sp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Authorised staff only" android:textColor="#53657C"
+            android:gravity="center" android:layout_marginTop="24dp"/>
+    </LinearLayout>
+</ScrollView>
